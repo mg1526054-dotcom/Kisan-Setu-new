@@ -1,0 +1,1 @@
+["week_of_year", "month", "lag_1", "lag_2", "lag_4", "roll_mean_4", "roll_std_4", "momentum", "rainfall_mm", "rainfall_deviation", "temp_min_c", "temp_max_c", "arrivals_lag_1", "arrival_trend"]

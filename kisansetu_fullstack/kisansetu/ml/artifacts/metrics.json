@@ -1,0 +1,10 @@
+{
+  "baseline_mae": 149.35,
+  "baseline_mape_pct": 6.09,
+  "model_mae": 205.44,
+  "model_rmse": 278.39,
+  "model_mape_pct": 8.62,
+  "range_coverage_pct": 87.7,
+  "n_train": 3050,
+  "n_test": 775
+}
